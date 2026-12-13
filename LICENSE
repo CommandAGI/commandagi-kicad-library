@@ -1,0 +1,9 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)
+
+This repository redistributes verbatim KiCad 10.0.6 library footprints and symbols
+from https://gitlab.com/kicad/libraries under CC-BY-SA 4.0 with the KiCad Library
+License Exception (boards/schematics instantiating these parts may be distributed
+under their own terms; redistributing the library itself remains CC-BY-SA-4.0).
+
+Full license text: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+Upstream attribution: KiCad Developers (https://www.kicad.org/).

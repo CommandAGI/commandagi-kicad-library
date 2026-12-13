@@ -1,0 +1,15 @@
+{
+  "name": "@commandagi/kicad-library",
+  "version": "10.0.6",
+  "description": "Verbatim KiCad 10.0.6 footprints and symbols used by CommandAGI's EDA board generator (CC-BY-SA-4.0).",
+  "license": "CC-BY-SA-4.0",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CommandAGI/commandagi-kicad-library.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./kicad-library.js": "./index.js"
+  }
+}
